@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-anon1596ms",
+  "source_url": "https://www.metmuseum.org/art/collection/search/368249",
+  "object": {
+    "title": "Manuscript album of designs for lace and embroidery"
+  },
+  "overview": {
+    "catalogue_note": "Anonymous German manuscript, ca. 1596. Met accession 53.566.7(1–69). All 72 Archive PDF pages were screened. Output is provisional and can include page margins and facing-page fragments. A 2022 recharting is recorded as a separate reference."
+  },
+  "references": [
+    {
+      "url": "https://archive.org/details/hough-1596-2022-album-of-designs",
+      "role": "later reconstruction",
+      "title": "Album of Designs for Lace and Embroidery",
+      "source_type": "Chart reconstruction",
+      "year": 2022,
+      "scope": "Reference for future folio matching"
+    }
+  ],
+  "dataset_catalogue": {
+    "code": "anon1596ms",
+    "title": "Manuscript album of designs for lace and embroidery",
+    "author": "Anonymous",
+    "place": "Germany",
+    "year": "ca. 1596",
+    "holder": "The Metropolitan Museum of Art",
+    "accession": "53.566.7(1–69)",
+    "rights": "Historical designs and Met Open Access images",
+    "status": "First pass · 129 draft grids",
+    "record_url": "https://www.metmuseum.org/art/collection/search/368249"
+  },
+  "gallery_source": {
+    "source_type": "Original manuscript scan",
+    "title": "Manuscript album of designs for lace and embroidery",
+    "year": "ca. 1596",
+    "url": "https://archive.org/details/Anonymous1596ManuscriptMET"
+  }
+}
