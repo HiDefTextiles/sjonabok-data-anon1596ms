@@ -6,7 +6,7 @@
     "title": "Manuscript album of designs for lace and embroidery"
   },
   "overview": {
-    "catalogue_note": "Anonymous German manuscript, ca. 1596. Met accession 53.566.7(1–69). All 72 Archive PDF pages were screened. Output is provisional and can include page margins and facing-page fragments. A 2022 recharting is recorded as a separate reference."
+    "catalogue_note": "The original whole-page pass was withdrawn after it captured facing pages, margins and printed grid lines. These three pilots use manually selected panel boundaries and sample the interiors of the cells. The designs were checked by eye against the scans. Individual cells still need review."
   },
   "references": [
     {
@@ -27,7 +27,7 @@
     "holder": "The Metropolitan Museum of Art",
     "accession": "53.566.7(1–69)",
     "rights": "Historical designs and Met Open Access images",
-    "status": "First pass · 129 draft grids",
+    "status": "3 pilot grids · page crops checked visually",
     "record_url": "https://www.metmuseum.org/art/collection/search/368249"
   },
   "gallery_source": {

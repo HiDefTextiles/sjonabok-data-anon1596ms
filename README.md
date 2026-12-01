@@ -1,9 +1,7 @@
 # Manuscript album of designs for lace and embroidery
 
-Anonymous German manuscript, ca. 1596. Met accession 53.566.7(1–69). All 72 Archive PDF pages were screened. Output is provisional and can include page margins and facing-page fragments. A 2022 recharting is recorded as a separate reference.
+The original whole-page pass was withdrawn after it captured facing pages, margins and printed grid lines. These three pilots use manually selected panel boundaries and sample the interiors of the cells. The designs were checked by eye against the scans. Individual cells still need review.
 
-[Source record](https://www.metmuseum.org/art/collection/search/368249)
+[Source record](https://www.metmuseum.org/art/collection/search/368249) · [Withdrawn first-pass audit](audit/rejected-first-pass/pages.csv)
 
-[First-pass inventory](books/first-pass.csv) · [Draft text grids](patterns/books/)
-
-[Reconstruction reference](https://archive.org/details/hough-1596-2022-album-of-designs)
+[Pilot grids](patterns/books/) · [2022 recharting reference](https://archive.org/details/hough-1596-2022-album-of-designs)
